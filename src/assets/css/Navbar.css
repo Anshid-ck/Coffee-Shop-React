@@ -1,0 +1,35 @@
+.navbar-logo img {
+    height: 40px; /* Default logo height */
+    width: auto;
+    object-fit: contain;
+    transition: opacity 0.3s ease; /* Smooth transition for hover effects */
+  }
+  
+  /* Center the logo vertically if needed */
+  .navbar-logo {
+    display: flex;
+    align-items: center;
+    padding: 0 10px;
+  }
+  
+  /* Navigation link styling (optional, to match your design) */
+  .nav-link {
+    color: #fff !important;
+    transition: color 0.3s ease;
+  }
+  
+  .nav-link:hover,
+  .nav-link.active {
+    color: #ffd700 !important; /* Highlight color on hover or when active */
+  }
+  
+  /* Responsive design */
+  @media (max-width: 768px) {
+    .navbar-logo img {
+      height: 30px; /* Smaller on mobile */
+    }
+  
+    .nav-link {
+      font-size: 0.9rem; /* Smaller text on mobile */
+    }
+  }
